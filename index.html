@@ -1,9 +1,102 @@
 <!DOCTYPE html>
-<html>
-<head><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sylvia Rajakumari Apps</title></head>
-<body style="font-family:Arial;padding:30px">
-  <h1>Sylvia Rajakumari Apps</h1>
-  <p><b>ArrowX</b> - Arrow puzzle game</p>
-  <p>Contact: sylviamilty@gmail.com</p>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sylvia Rajakumari – Games & Apps</title>
+<meta name="description" content="Mobile games and apps for Android by Sylvia Rajakumari: Kiki's Treasure, Starlight Guardians, Mini Game Hub and CivilCalcPro.">
+<link rel="icon" href="kikis-treasure-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#110C24; --panel:#1C1636; --line:#3D3368; --ink:#ECE8F7; --mute:#B4AAD6; --gold:#F2B441; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:radial-gradient(1100px 600px at 80% -10%, #2B2060, var(--bg)); color:var(--ink); font:16px/1.6 Nunito, system-ui, sans-serif; }
+  a { color:#8EC5FF; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
+  header { padding:28px 0 8px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .brand { font:800 22px/1 Cinzel, serif; color:var(--gold); text-decoration:none; }
+  nav a { color:var(--mute); text-decoration:none; font-weight:700; margin-left:18px; }
+  nav a:hover { color:var(--ink); }
+  .hero { display:grid; grid-template-columns:1.05fr 1fr; gap:32px; align-items:center; padding:36px 0 48px; }
+  .hero h1 { font:800 clamp(34px,5vw,52px)/1.05 Cinzel, serif; color:var(--gold); margin:0 0 12px; }
+  .hero p { color:#D9D3EE; font-size:18px; margin:0 0 22px; max-width:520px; }
+  .hero img { width:100%; border-radius:20px; box-shadow:0 24px 60px rgba(0,0,0,.5); border:1px solid var(--line); }
+  .btn { display:inline-block; background:var(--gold); color:#2A1A05; font-weight:800; padding:12px 22px; border-radius:12px; text-decoration:none; box-shadow:0 4px 0 #A8731C; }
+  .tag { display:inline-block; font-size:13px; font-weight:800; padding:3px 10px; border-radius:20px; background:#2A2250; color:var(--gold); border:1px solid var(--line); margin-bottom:12px; }
+  h2 { font:800 28px/1.1 Cinzel, serif; color:var(--gold); margin:0 0 18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:18px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:20px; display:flex; flex-direction:column; gap:8px; }
+  .card h3 { margin:0; font-size:20px; }
+  .card p { margin:0; color:var(--mute); flex:1; }
+  .art { height:120px; border-radius:12px; margin-bottom:6px; display:grid; place-items:center; font:800 34px Cinzel, serif; color:rgba(255,255,255,.9); }
+  .art img { width:100%; height:100%; object-fit:cover; border-radius:12px; }
+  .status { font-size:13px; font-weight:800; color:var(--gold); }
+  section { padding:24px 0 40px; }
+  .contact { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:24px; }
+  footer { padding:28px 0 40px; color:var(--mute); font-size:14px; border-top:1px solid var(--line); margin-top:20px; }
+  footer a { color:var(--mute); }
+  @media (max-width:760px) { .hero { grid-template-columns:1fr; padding-top:16px; } nav a { margin:0 14px 0 0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">Sylvia Rajakumari</a>
+    <nav><a href="#games">Games & apps</a><a href="#contact">Contact</a><a href="kikis-treasure-privacy.html">Privacy</a></nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <span class="tag">Coming soon to Google Play</span>
+      <h1>Kiki's Treasure</h1>
+      <p>A memory maze adventure. The floor shows its hidden pits only once. Remember them, follow your lantern and Kiki the little white bird, dodge the monsters and find the golden treasure.</p>
+      <a class="btn" href="#games">See all games</a>
+    </div>
+    <img src="kikis-treasure.jpg" alt="Kiki's Treasure: a girl with a lantern and a white bird in front of a glowing tower at night" width="1024" height="500">
+  </div>
+
+  <section id="games">
+    <h2>Games & apps</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="art"><img src="kikis-treasure.jpg" alt=""></div>
+        <h3>Kiki's Treasure</h3>
+        <p>Memory maze game with endless floors, a daily floor, monsters and sudden pits.</p>
+        <span class="status">Coming soon</span>
+        <a href="kikis-treasure-privacy.html">Privacy policy</a>
+      </div>
+      <div class="card">
+        <div class="art" style="background:linear-gradient(135deg,#3B2A7A,#7A4FD1,#F2B441)">SG</div>
+        <h3>Starlight Guardians</h3>
+        <p>Side-scrolling adventure with magical creatures, worlds and boss battles.</p>
+        <span class="status">Coming soon</span>
+      </div>
+      <div class="card">
+        <div class="art" style="background:linear-gradient(135deg,#0F5E66,#3FB0A6,#FFD25A)">MG</div>
+        <h3>Mini Game Hub</h3>
+        <p>A collection of quick, colourful mini games in one app.</p>
+        <span class="status">Coming soon</span>
+      </div>
+      <div class="card">
+        <div class="art" style="background:linear-gradient(135deg,#1E3A5F,#4F7BE8,#9AD0FF)">CC</div>
+        <h3>CivilCalcPro</h3>
+        <p>Civil engineering calculators and house plan ideas for builders and students.</p>
+        <a href="https://play.google.com/store/search?q=CivilCalcPro&amp;c=apps">View on Google Play</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Contact</h2>
+      <p>Questions, feedback or business enquiries: <a href="mailto:sylviamilty@gmail.com">sylviamilty@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Sylvia Rajakumari · <a href="kikis-treasure-privacy.html">Kiki's Treasure privacy policy</a>
+  </footer>
+</div>
 </body>
 </html>
